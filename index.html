@@ -18,6 +18,89 @@
     <!-- color scheme -->
     <link id="colors" href="css/colors/scheme-01.css" rel="stylesheet" type="text/css" >
 
+
+    <style>
+        .banner-img {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .banner-img img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-height: 500px;
+            object-fit: cover;
+        }
+
+        /* Tablet screens */
+        @media (max-width: 768px) {
+            .banner-img img {
+                max-height: 350px;
+            }
+        }
+
+        /* Small tablets and large phones */
+        @media (max-width: 576px) {
+            .banner-img img {
+                max-height: 280px;
+            }
+        }
+
+        /* Mobile screens */
+        @media (max-width: 480px) {
+            .banner-img img {
+                max-height: 220px;
+            }
+        }
+
+        /* Fix overlapping cards on mobile */
+        @media (max-width: 768px) {
+            .relative {
+                position: relative !important;
+            }
+
+            .abs {
+                position: static !important;
+                margin-bottom: 15px;
+            }
+
+            .abs-middle {
+                transform: none !important;
+            }
+
+            .abs.end-0.abs-middle {
+                margin-bottom: 20px;
+                width: 100% !important;
+            }
+
+            .abs.start-0.bottom-10 {
+                width: 100% !important;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .abs {
+                position: static !important;
+                margin-bottom: 12px;
+            }
+
+            .abs.end-0.abs-middle,
+            .abs.start-0.bottom-10 {
+                width: 100% !important;
+                margin-bottom: 15px;
+            }
+        }
+
+        /* Hide gallery columns on mobile */
+        @media (max-width: 768px) {
+            .col-lg-6:first-child .row {
+                display: none;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -139,9 +222,9 @@
                                 </div>
                             </div>
 
-                            <div class="w-100 rounded-1 overflow-hidden mb-25 wow zoomIn d-inline-block">
-                                        <img src="images/nav1.jpg" class="w-100 wow scaleIn" alt="">
-                                    </div>
+                            <div class="banner-img rounded-1 overflow-hidden mb-25 wow zoomIn">
+                                <img src="images/nav1.jpg" class="img-responsive wow scaleIn" alt="Dental clinic interior">
+                            </div>
                             <!-- <img src="images/gallery/Nivali_home.webp" class="w-100 wow fadeInUp rounded-10" data-wow-delay=".3s" alt=""> -->
                         </div>                        
                     </div>
